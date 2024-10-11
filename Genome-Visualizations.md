@@ -1,1 +1,0 @@
-Here is a link to a great resource for genome visualization: https://cmdcolin.github.io/awesome-genome-visualization/?latest=true
