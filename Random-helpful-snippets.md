@@ -1,0 +1,1 @@
+* To match a pattern in header of fasta and output to file `seqkit grep -r -p "%|MP|%" gisaid_b_c-20241115_matched.fasta -o by_segment/gisaid_b_c-20241115_matched_MP.fasta`
